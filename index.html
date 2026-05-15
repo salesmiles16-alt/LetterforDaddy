@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Daddy ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    overflow:hidden;
+    background:linear-gradient(135deg,#ffc1d6,#ffb6d9,#ffd6eb,#fbcfe8);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+/* FLOATING HEARTS */
+
+.hearts{
+    position:absolute;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    top:0;
+    left:0;
+}
+
+.heart{
+    position:absolute;
+    color:#ff4d88;
+    animation:floatUp linear infinite;
+    opacity:0.7;
+}
+
+@keyframes floatUp{
+    from{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    to{
+        transform:translateY(-120vh);
+        opacity:1;
+    }
+}
+
+/* CARD */
+
+.card{
+    position:relative;
+    width:90%;
+    max-width:800px;
+    background:rgba(255,255,255,0.93);
+    border-radius:30px;
+    padding:45px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,0.18);
+    animation:fadeUp 1.5s ease;
+    z-index:2;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.big-heart{
+    font-size:70px;
+    animation:float 2s infinite ease-in-out;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+
+h1{
+    font-size:2.8rem;
+    margin:15px 0;
+    color:#ff4d88;
+}
+
+.subtitle{
+    color:black;
+    font-size:1.1rem;
+    margin-bottom:25px;
+    font-weight:500;
+}
+
+.message{
+    color:black;
+    line-height:2;
+    font-size:1.08rem;
+    font-weight:500;
+}
+
+.highlight{
+    color:#ff4d88;
+    font-weight:bold;
+}
+
+.i-love-you{
+    margin-top:30px;
+    color:#ff4d88;
+    font-size:2rem;
+    font-weight:bold;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px #ffb6d5;
+    }
+    to{
+        text-shadow:0 0 20px #ff4d88;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+    .card{
+        padding:30px 22px;
+    }
+
+    h1{
+        font-size:2rem;
+    }
+
+    .message{
+        font-size:0.98rem;
+    }
+
+    .i-love-you{
+        font-size:1.5rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<div class="card">
+
+    <div class="big-heart">❤️</div>
+
+    <h1>Happy 2 Months Daddy 💗</h1>
+
+    <p class="subtitle">
+        4 months since January and you're still my favorite person 💞
+    </p>
+
+    <div class="message">
+
+        Hi daddy 💌<br><br>
+
+        Happy 2 months to us ❤️  
+        I know our relationship isn’t perfect.  
+        We already had so many misunderstandings, tampuhan, and fights, especially because of my mood swings, pagiging maldita, and topak 🥺<br><br>
+
+        But despite all of that, thank you for still staying beside me.  
+        Thank you for being patient with me even during the times I become difficult to understand 💗<br><br>
+
+        Even though we’re far from each other, you still make me feel loved every single day.  
+        Distance never stopped me from loving and caring about you deeply 💞<br><br>
+
+        Since January, you became one of the most special people in my life.  
+        You became my comfort, my safe place, and one of the reasons why my days became happier 🫶<br><br>
+
+        <span class="highlight">
+        Thank you for every effort, every reassurance, every late-night call, every lambing, and every time you choose to fix things with me instead of giving up ❤️
+        </span><br><br>
+
+        No matter how many fights we have,  
+        I will always choose you every single time 💗<br><br>
+
+        I love every little thing about you — your voice, your effort, your presence, and the way you make me feel safe even from far away 💞<br><br>
+
+        And hopefully someday, there will be no more distance between us anymore 🌸
+
+    </div>
+
+    <div class="i-love-you">
+        I LOVE YOU SO MUCH DADDY ❤️❤️❤️
+    </div>
+
+</div>
+
+<script>
+
+/* FLOATING HEARTS */
+
+for(let i = 0; i < 60; i++){
+
+    let heart = document.createElement('div');
+
+    heart.className = 'heart';
+
+    heart.innerHTML = '❤️';
+
+    heart.style.left = Math.random() * 100 + '%';
+
+    heart.style.fontSize = (Math.random() * 20 + 15) + 'px';
+
+    heart.style.animationDuration = (Math.random() * 5 + 5) + 's';
+
+    document.querySelector('.hearts').appendChild(heart);
+}
+
+</script>
+
+</body>
+</html>
